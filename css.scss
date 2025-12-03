@@ -1,0 +1,66 @@
+$primary: #4ade80;
+$bg: #0f172a;
+$card-bg: #1e293b;
+$text-light: #e2e8f0;
+$radius: 12px;
+$padding: 14px;
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+body {
+  background: $bg;
+  color: $text-light;
+  font-family: Arial, sans-serif;
+  .container {
+    width: 400px;
+    margin: 60px auto;
+    background: $card-bg;
+    padding: 30px;
+    border-radius: $radius;
+    box-shadow: 0 4px 14px rgba(0,0,0,.4);
+    h2 {
+      margin-bottom: 10px;
+      color: $primary;
+    }
+
+    .field {
+      margin: 10px 0;
+
+      label {
+        display: block;
+        margin-bottom: 4px;
+      }
+
+      input {
+        width: 100%;
+        padding: $padding;
+        border-radius: $radius;
+        border: 1px solid #334155;
+        background: #0b1220;
+        color: $text-light;
+
+        &:focus {
+          border-color: $primary;
+        }
+      }
+    }
+
+    button {
+      @include flex-center;
+      width: 100%;
+      padding: $padding;
+      background: $primary;
+      color: #052e16;
+      border: none;
+      border-radius: $radius;
+      cursor: pointer;
+      font-weight: 600;
+
+      &:hover {
+        opacity: .9;
+      }
+    }
+  }
+}

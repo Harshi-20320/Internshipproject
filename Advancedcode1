@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crypto Price API</title>
+    <link rel="stylesheet" href="API.css">
+</head>
+<body>
+    <h1>Top 5 Cryptocurrencies</h1>
+    <button id="loadDataBtn">Load Crypto Prices</button>
+    <div id="output"></div>
+
+    <script src="API.js"></script>
+</body>
+</html>

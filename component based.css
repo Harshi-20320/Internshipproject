@@ -1,0 +1,11 @@
+.bg-gradient {
+  background: radial-gradient(80% 120% at 0% 0%, #0ea5e9 0%, transparent 50%),
+              radial-gradient(80% 120% at 100% 0%, #22c55e 0%, transparent 50%);
+}
+.glass {
+  background: rgba(255,255,255,.02);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255,255,255,.08);
+  border-radius: 1rem;
+}
+.card-header { font-weight: 600; }

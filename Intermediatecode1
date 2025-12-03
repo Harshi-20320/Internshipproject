@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Design Example</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>Responsive Web Design</h1>
+        <p>Resize the browser to see the layout adjust!</p>
+    </header>
+
+    <section class="content">
+        <div class="box">HTML is the structure of a webpage.</div>
+        <div class="box">CSS styles make webpages beautiful.</div>
+        <div class="box">Responsive design makes webpages mobile-friendly!</div>
+    </section>
+
+    <footer class="footer">
+        © 2025 Responsive Website | Task 3
+    </footer>
+
+</body>
+</html>

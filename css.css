@@ -1,0 +1,53 @@
+body {
+  background: #0f172a;
+  color: #e2e8f0;
+  font-family: Arial, sans-serif;
+}
+body .container {
+  width: 400px;
+  margin: 60px auto;
+  background: #1e293b;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+}
+body .container h2 {
+  margin-bottom: 10px;
+  color: #4ade80;
+}
+body .container .field {
+  margin: 10px 0;
+}
+body .container .field label {
+  display: block;
+  margin-bottom: 4px;
+}
+body .container .field input {
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid #334155;
+  background: #0b1220;
+  color: #e2e8f0;
+}
+body .container .field input:focus {
+  border-color: #4ade80;
+}
+body .container button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 14px;
+  background: #4ade80;
+  color: #052e16;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+}
+body .container button:hover {
+  opacity: 0.9;
+}
+
+/*# sourceMappingURL=css.css.map */

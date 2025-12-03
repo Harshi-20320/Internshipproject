@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Task 7 • Component-Based Styling (Bootstrap)</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="component based.css">
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary border-bottom sticky-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#"><i class="bi bi-bootstrap"></i> Cognifyz Forms</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="nav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active" href="#">Sign Up</a></li>
+            <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+            <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <header class="py-5 bg-gradient">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-6">
+            <h1 class="display-5 fw-semibold">Create your account</h1>
+            <p class="lead text-secondary">Component-based layout using Bootstrap 5. Custom validations, responsive grid, and utility classes.</p>
+            <a href="#signup" class="btn btn-success btn-lg"><i class="bi bi-magic"></i> Start now</a>
+          </div>
+          <div class="col-lg-6">
+            <div class="card glass shadow-lg">
+              <div class="card-body p-4">
+                <div class="d-flex align-items-center gap-3">
+                  <i class="bi bi-shield-lock fs-1 text-success"></i>
+                  <div>
+                    <h5 class="mb-1">Why Bootstrap?</h5>
+                    <small class="text-secondary">Fast development, consistent components, accessible by default.</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main class="py-5" id="signup">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-8">
+            <div class="card shadow-lg glass">
+              <div class="card-body p-4 p-lg-5">
+                <h2 class="h3 mb-3">Sign up</h2>
+                <p class="text-secondary mb-4">Please fill the form. All fields are required.</p>
+                <form id="signupForm" class="needs-validation" novalidate>
+                  <div class="mb-3">
+                    <label for="fullName" class="form-label">Full Name</label>
+                    <input type="text" class="form-control" id="fullName" placeholder="Abhi Kumar" minlength="3" required>
+                    <div class="invalid-feedback">Use at least 3 characters.</div>
+                  </div>
+                  <div class="row g-3">
+                    <div class="col-md-6">
+                      <label for="email" class="form-label">Email</label>
+                      <input type="email" class="form-control" id="email" placeholder="you@example.com" required>
+                      <div class="invalid-feedback">Enter a valid email.</div>
+                    </div>
+                    <div class="col-md-6">
+                      <label for="phone" class="form-label">Phone</label>
+                      <input type="tel" class="form-control" id="phone" placeholder="10-digit number" pattern="^[0-9]{10}$" required>
+                      <div class="invalid-feedback">Enter exactly 10 digits.</div>
+                    </div>
+                  </div>
+
+                  <div class="row g-3 mt-1">
+                    <div class="col-md-6">
+                      <label for="password" class="form-label">Password</label>
+                      <div class="input-group" data-component="password">
+                        <input type="password" class="form-control" id="password" placeholder="Min 8 chars, 1 number" required>
+                        <button class="btn btn-outline-secondary" type="button" id="togglePass"><i class="bi bi-eye"></i></button>
+                        <div class="invalid-feedback">Min 8 characters and include a number.</div>
+                      </div>
+                      <div class="form-text"><span id="passHints" class="text-secondary">Strength: <b>—</b></span></div>
+                    </div>
+                    <div class="col-md-6">
+                      <label for="confirmPassword" class="form-label">Confirm Password</label>
+                      <input type="password" class="form-control" id="confirmPassword" required>
+                      <div class="invalid-feedback">Passwords must match.</div>
+                    </div>
+                  </div>
+
+                  <div class="row g-3 mt-1">
+                    <div class="col-md-6">
+                      <label for="age" class="form-label">Age</label>
+                      <input type="number" class="form-control" id="age" min="18" max="120" required>
+                      <div class="invalid-feedback">Age must be between 18 and 120.</div>
+                    </div>
+                    <div class="col-md-6 d-flex align-items-end">
+                      <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="terms" required>
+                        <label class="form-check-label" for="terms">I agree to the terms</label>
+                        <div class="invalid-feedback">Please accept the terms.</div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="d-grid d-sm-flex gap-3 mt-4">
+                    <button class="btn btn-success btn-lg flex-fill" type="submit">Create Account</button>
+                    <button class="btn btn-outline-secondary flex-fill" type="reset">Reset</button>
+                  </div>
+
+                  <div id="formMessage" class="alert alert-success mt-4 d-none" role="alert">
+                    Form looks great! Submitting...
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="card shadow glass">
+              <div class="card-header">
+                <i class="bi bi-lightning-charge"></i> Components used
+              </div>
+              <ul class="list-group list-group-flush">
+                <li class="list-group-item">Navbar</li>
+                <li class="list-group-item">Grid system</li>
+                <li class="list-group-item">Cards</li>
+                <li class="list-group-item">Forms & Validation</li>
+                <li class="list-group-item">Buttons & Utilities</li>
+              </ul>
+            </div>
+
+            <div id="features" class="card shadow glass mt-4">
+              <div class="card-body">
+                <h5 class="card-title">Customizations</h5>
+                <p class="card-text text-secondary">Glassmorphism card style, gradient hero, password eye toggle, and live password strength hints.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <section id="faq" class="mt-5">
+          <div class="accordion" id="faqAcc">
+            <div class="accordion-item glass">
+              <h2 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#q1">
+                  Does this create a real account?
+                </button>
+              </h2>
+              <div id="q1" class="accordion-collapse collapse show" data-bs-parent="#faqAcc">
+                <div class="accordion-body">
+                  No. This demo validates on the client only. Connect a backend to persist users.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item glass mt-3">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q2">
+                  Can I switch to a light theme?
+                </button>
+              </h2>
+              <div id="q2" class="accordion-collapse collapse" data-bs-parent="#faqAcc">
+                <div class="accordion-body">
+                  Change <code>data-bs-theme="dark"</code> on the <code>&lt;html&gt;</code> tag to <code>light</code>.
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="py-4 border-top mt-5">
+      <div class="container small text-secondary">
+        Built with Bootstrap 5.3 components for Task 7.
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="component based.js"></script>
+  </body>
+</html>
